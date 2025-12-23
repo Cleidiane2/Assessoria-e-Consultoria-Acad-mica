@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cleidiane Barrense | Assessoria e Consultoria Acadêmica</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', Arial, sans-serif;
+    }
+
+    body {
+      background: linear-gradient(135deg, #4b0082, #8a2be2);
+      color: #ffffff;
+      min-height: 100vh;
+    }
+
+    header {
+      padding: 90px 20px;
+      text-align: center;
+      background: rgba(0, 0, 0, 0.3);
+      animation: fadeDown 1.5s ease;
+    }
+
+    header h1 {
+      font-size: 3em;
+      margin-bottom: 15px;
+    }
+
+    header p {
+      font-size: 1.4em;
+      color: #f0e6ff;
+    }
+
+    section {
+      max-width: 1100px;
+      margin: 50px auto;
+      padding: 40px;
+      background: rgba(255, 255, 255, 0.1);
+      border-radius: 18px;
+      box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
+      animation: fadeUp 1.4s ease;
+    }
+
+    section h2 {
+      font-size: 2.2em;
+      margin-bottom: 20px;
+      color: #ffe6ff;
+    }
+
+    section p {
+      font-size: 1.15em;
+      line-height: 1.8;
+      text-align: justify;
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 25px;
+      margin-top: 30px;
+    }
+
+    .card {
+      background: rgba(0, 0, 0, 0.35);
+      padding: 30px;
+      border-radius: 16px;
+      transition: transform 0.4s ease, box-shadow 0.4s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-12px) scale(1.02);
+      box-shadow: 0 25px 45px rgba(0, 0, 0, 0.6);
+    }
+
+    .card h3 {
+      margin-bottom: 12px;
+      font-size: 1.4em;
+      color: #ffccff;
+    }
+
+    footer {
+      text-align: center;
+      padding: 35px 20px;
+      background: rgba(0, 0, 0, 0.4);
+      margin-top: 70px;
+      font-size: 1em;
+    }
+
+    footer span {
+      color: #ffccff;
+    }
+
+    @keyframes fadeDown {
+      from { opacity: 0; transform: translateY(-40px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(50px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    @media (max-width: 600px) {
+      header h1 {
+        font-size: 2.2em;
+      }
+
+      header p {
+        font-size: 1.2em;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Cleidiane Barrense</h1>
+    <p>Assessoria e Consultoria Acadêmica</p>
+  </header>
+
+  <section>
+    <h2>Quem Sou</h2>
+    <p>
+      Sou <strong>Cleidiane Barrense</strong>, profissional especializada em Assessoria e Consultoria Acadêmica,
+      com foco em auxiliar estudantes, pesquisadores e profissionais na construção de uma trajetória acadêmica
+      sólida, organizada e de qualidade. Meu compromisso é oferecer suporte estratégico, ético e personalizado
+      para cada cliente.
+    </p>
+  </section>
+
+  <section>
+    <h2>Áreas de Atuação</h2>
+    <div class="cards">
+      <div class="card">
+        <h3>Assessoria Acadêmica</h3>
+        <p>Orientação individualizada para planejamento de estudos, organização acadêmica e acompanhamento educacional.</p>
+      </div>
+      <div class="card">
+        <h3>Consultoria Científica</h3>
+        <p>Suporte na elaboração, revisão e estruturação de artigos, TCCs, projetos e trabalhos científicos.</p>
+      </div>
+      <div class="card">
+        <h3>Metodologia e Normas</h3>
+        <p>Auxílio completo em normas acadêmicas (ABNT, APA e outras) e metodologia científica.</p>
+      </div>
+      <div class="card">
+        <h3>Planejamento Educacional</h3>
+        <p>Estratégias personalizadas para desenvolvimento acadêmico e melhoria do desempenho educacional.</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Missão</h2>
+    <p>
+      Promover o crescimento acadêmico com responsabilidade, clareza e excelência,
+      contribuindo para que cada estudante alcance seus objetivos com segurança,
+      organização e confiança.
+    </p>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 - <span>Cleidiane Barrense</span></p>
+    <p>Assessoria e Consultoria Acadêmica</p>
+  </footer>
+
+</body>
+</html>
